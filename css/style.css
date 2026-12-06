@@ -127,6 +127,7 @@ section{padding:80px 0}
 .pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:stretch}
 .plan{background:var(--white);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:var(--shadow)}
 .plan.popular{transform:translateY(-12px);box-shadow:0 24px 48px rgba(0,0,0,.45)}
+.plan.popular .plan-top{padding-top:54px}
 .plan-top{background:var(--cream);padding:26px 24px 20px;text-align:center;border-bottom:1px solid #E7E2CF}
 .plan-top .eyebrow{margin-bottom:6px}
 .plan-top h3{font-size:1.25rem;margin-bottom:8px}
@@ -138,7 +139,7 @@ section{padding:80px 0}
 .plan-body li{padding:7px 0 7px 28px;position:relative;color:var(--grey);font-size:.95rem}
 .plan-body li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:800}
 .plan-body .btn{width:100%}
-.ribbon{position:absolute;top:20px;right:-38px;transform:rotate(45deg);background:var(--red-dark);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 42px;z-index:2;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.ribbon{position:absolute;top:14px;right:14px;transform:none;background:var(--red-dark);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;z-index:2;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
 .price-note{text-align:center;color:var(--grey-light);margin-top:28px;font-size:.95rem}
 
 /* Red band */
@@ -300,7 +301,7 @@ section{padding:80px 0}
 .plan-top .price{transition:transform .25s ease}
 .plan:hover .price{transform:scale(1.06)}
 .ribbon{transition:transform .25s ease}
-.plan:hover .ribbon{transform:rotate(45deg) scale(1.08)}
+.plan:hover .ribbon{transform:scale(1.08)}
 .channel{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
 .channel:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px);box-shadow:0 16px 32px rgba(0,0,0,.35)}
 .channel .tile-icon{transition:transform .25s ease}
