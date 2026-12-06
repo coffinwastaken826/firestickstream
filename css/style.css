@@ -145,7 +145,7 @@ section{padding:80px 0}
 .plan-body li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:800}
 .plan-body .btn{width:100%}
 .ribbon{position:absolute;top:14px;right:14px;transform:none;background:var(--red-dark);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;z-index:2;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
-.price-note{text-align:center;color:var(--grey-light);margin-top:28px;font-size:.95rem}
+
 
 /* Red band */
 .red-band{background:var(--red-dark);position:relative;overflow:hidden;padding:64px 0}
