@@ -33,4 +33,22 @@
     if (nextBtn) nextBtn.addEventListener('click', function () { show(current + 1); start(); });
     start();
   }
+
+  // 3D tilt on cards: follows the mouse, max 5 degrees, fine pointers only
+  if (window.matchMedia('(pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var tiltEls = document.querySelectorAll('.plan, .blog-card, .device, .card, .step, .channel, .contact-card, .live-tv');
+    tiltEls.forEach(function (el) {
+      el.addEventListener('mousemove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.setProperty('--ry', (x * 5).toFixed(2) + 'deg');
+        el.style.setProperty('--rx', (-y * 5).toFixed(2) + 'deg');
+      });
+      el.addEventListener('mouseleave', function () {
+        el.style.setProperty('--rx', '0deg');
+        el.style.setProperty('--ry', '0deg');
+      });
+    });
+  }
 })();
