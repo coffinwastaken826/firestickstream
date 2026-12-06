@@ -69,7 +69,6 @@ section{padding:80px 0}
 .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat;opacity:0;transition:opacity .8s ease;z-index:1;pointer-events:none}
 .hero-slide.active{opacity:1;z-index:2;pointer-events:auto}
 .hero-slide::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(13,10,20,.86) 0%,rgba(23,20,34,.62) 55%,rgba(23,20,34,.30) 100%);pointer-events:none}
-.hero::after{content:"";position:absolute;inset:0;z-index:3;background:repeating-linear-gradient(115deg,rgba(255,255,255,.018) 0 2px,transparent 2px 26px);pointer-events:none}
 .hero-content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;padding:90px 0 130px}
 .hero h1,.hero .hero-h{font-size:clamp(2.3rem,5vw,3.9rem);font-weight:800;letter-spacing:-.01em;line-height:1.08;max-width:720px}
 .hero h1 .line-gold,.hero .hero-h .line-gold{display:block;color:var(--gold)}

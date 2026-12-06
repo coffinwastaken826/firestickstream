@@ -31,8 +31,6 @@
     function start() { stop(); timer = setInterval(function () { show(current + 1); }, DELAY); }
     if (prevBtn) prevBtn.addEventListener('click', function () { show(current - 1); start(); });
     if (nextBtn) nextBtn.addEventListener('click', function () { show(current + 1); start(); });
-    slider.addEventListener('mouseenter', stop);
-    slider.addEventListener('mouseleave', start);
     start();
   }
 })();
