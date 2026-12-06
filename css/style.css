@@ -169,11 +169,11 @@ section{padding:80px 0}
 /* Featured channels (dark navy) */
 .featured-section{background:transparent}
 .channel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.channel{background:var(--navy-2);border:1px solid var(--navy-line);border-radius:10px;padding:26px 22px;transition:transform .15s ease,border-color .15s ease}
+.channel{background:#fff;border:1px solid #E7E2CF;border-radius:10px;padding:26px 22px;transition:transform .15s ease,border-color .15s ease}
 .channel:hover{transform:translateY(-3px);border-color:var(--red)}
 .channel .tile-icon{width:46px;height:46px;color:var(--red);margin-bottom:14px}
-.channel b{display:block;color:#fff;font-size:1.05rem;font-family:'Montserrat',sans-serif;margin-bottom:4px}
-.channel span{color:var(--grey-light);font-size:.9rem}
+.channel b{display:block;color:var(--ink);font-size:1.05rem;font-family:'Montserrat',sans-serif;margin-bottom:4px}
+.channel span{color:var(--grey);font-size:.9rem}
 
 /* Devices (white) */
 .devices-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
