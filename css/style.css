@@ -6,6 +6,7 @@
   --navy:#171422;
   --navy-2:#211D2E;
   --navy-line:#2E2940;
+  --bg-dark:linear-gradient(180deg,#251E3E 0%,#171422 55%,#0E0A18 100%);
   --cream:#F4F2E9;
   --white:#FFFFFF;
   --ink:#171422;
@@ -65,7 +66,7 @@ section{padding:80px 0}
 .nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:10px;width:42px;height:42px;font-size:1.25rem;cursor:pointer}
 
 /* Hero slider: full-height rotating photo slides, crossfade, side arrows */
-.hero{position:relative;height:100vh;min-height:640px;padding:0;background:var(--navy);overflow:hidden}
+.hero{position:relative;height:100vh;min-height:640px;padding:0;background:var(--bg-dark);overflow:hidden}
 .hero-slides{position:absolute;inset:0}
 .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat;opacity:0;transition:opacity .8s ease;z-index:1;pointer-events:none}
 .hero-slide.active{opacity:1;z-index:2;pointer-events:auto}
@@ -123,7 +124,7 @@ section{padding:80px 0}
 .visual-caption{color:var(--grey-light);font-size:.92rem;margin-top:16px;text-align:center}
 
 /* Pricing (dark navy) */
-.pricing-section{background:var(--navy)}
+.pricing-section{background:var(--bg-dark)}
 .pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:stretch}
 .plan{background:var(--white);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:var(--shadow)}
 .plan.popular{transform:translateY(-12px);box-shadow:0 24px 48px rgba(0,0,0,.45)}
@@ -168,7 +169,7 @@ section{padding:80px 0}
 .burst span{position:relative;z-index:2;color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;font-size:.85rem;line-height:1.25;text-transform:uppercase}
 
 /* Featured channels (dark navy) */
-.featured-section{background:var(--navy)}
+.featured-section{background:var(--bg-dark)}
 .channel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .channel{background:var(--navy-2);border:1px solid var(--navy-line);border-radius:10px;padding:26px 22px;transition:transform .15s ease,border-color .15s ease}
 .channel:hover{transform:translateY(-3px);border-color:var(--red)}
@@ -184,13 +185,13 @@ section{padding:80px 0}
 .device p{color:var(--grey);font-size:.94rem}
 
 /* Newsletter band */
-.news-band{background:var(--navy);border-top:4px solid var(--red);position:relative;overflow:hidden;padding:72px 0;text-align:center}
+.news-band{background:var(--bg-dark);border-top:4px solid var(--red);position:relative;overflow:hidden;padding:72px 0;text-align:center}
 .news-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1.5px,transparent 1.5px);background-size:24px 24px;opacity:.4;pointer-events:none}
 .news-band .container{position:relative;z-index:2}
 .news-band h2{color:#fff;font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:800;margin:10px 0 26px}
 
 /* Footer */
-.site-footer{background:var(--navy);border-top:1px solid var(--navy-line);padding:48px 0 28px;text-align:center}
+.site-footer{background:var(--bg-dark);border-top:1px solid var(--navy-line);padding:48px 0 28px;text-align:center}
 .site-footer .logo{justify-content:center;margin-bottom:14px}
 .site-footer p{color:var(--grey-light);max-width:560px;margin:0 auto 18px}
 .footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin-bottom:18px}
@@ -371,7 +372,7 @@ section{padding:80px 0}
 
 
 /* VOD poster wall (homepage): two marquee rows above the family section */
-.vod-section{background:var(--navy);overflow:hidden}
+.vod-section{background:var(--bg-dark);overflow:hidden}
 .vod-section .section-head{margin:36px auto 40px}
 .vod-section .vod-accent{color:var(--red)}
 .vod-row{overflow:hidden;margin-bottom:16px;padding:12px 0}
