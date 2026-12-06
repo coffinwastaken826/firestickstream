@@ -372,7 +372,7 @@ section{padding:80px 0}
 
 
 /* VOD poster wall (homepage): two marquee rows above the family section */
-.vod-section{background:var(--bg-dark);overflow:hidden}
+.vod-section{overflow:hidden}
 .vod-section .section-head{margin:36px auto 40px}
 .vod-section .vod-accent{color:var(--red)}
 .vod-row{overflow:hidden;margin-bottom:16px;padding:12px 0}
@@ -381,7 +381,7 @@ section{padding:80px 0}
 .vod-row-reverse .vod-track{animation-direction:reverse}
 .vod-row:hover .vod-track{animation-play-state:paused}
 @keyframes vodScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.vod-card{position:relative;flex:0 0 auto;width:170px;margin-right:16px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.vod-card{position:relative;flex:0 0 auto;width:170px;margin-right:16px;border-radius:12px;overflow:hidden;border:1px solid rgba(23,20,34,.12);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
 .vod-card img{width:100%;height:auto;display:block;aspect-ratio:2/3;object-fit:cover}
 .vod-card-meta{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 12px;background:linear-gradient(180deg,transparent,rgba(5,7,13,.92));text-align:left}
 .vod-genre{display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-light)}
