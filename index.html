@@ -38,17 +38,56 @@
 </header>
 
 <main>
-<!-- HERO -->
-<section class="hero">
-  <div class="container">
-    <h1><span class="line-gold">Your Favourite Shows</span><span class="line-white">and Live Sport in 4K</span></h1>
-    <p class="lead">FirestickStream brings live TV, Sky Sports, movies and more to your Firestick, Smart TV and Sky Glass, in crisp 4K and 8K. Set up in minutes, with a free 24-hour trial.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-red btn-lg" href="https://wa.me/447877815180?text=Hi%20FirestickStream%2C%20I%20want%20to%20get%20started.">Get Started</a>
-      <a class="btn btn-gold btn-lg" href="/pricing">See Plans</a>
+<!-- HERO SLIDER -->
+<section class="hero" id="heroSlider">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image:url('/assets/hero-1.jpg')">
+      <div class="container hero-content">
+        <h1><span class="line-gold">Your Favourite Shows</span><span class="line-white">and Live Sport in 4K</span></h1>
+        <p class="lead">FirestickStream brings live TV, Sky Sports, movies and more to your Firestick, Smart TV and Sky Glass, in crisp 4K and 8K. Set up in minutes, with a free 24-hour trial.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red btn-lg" href="https://wa.me/447877815180?text=Hi%20FirestickStream%2C%20I%20want%20to%20get%20started.">Get Started</a>
+          <a class="btn btn-gold btn-lg" href="#pricing">See Plans</a>
+        </div>
+        <p class="hero-note"><strong>Free 24-hour trial.</strong> 7-day money-back promise. No card needed.</p>
+      </div>
     </div>
-    <p class="hero-note"><strong>Free 24-hour trial.</strong> 7-day money-back promise. No card needed.</p>
+    <div class="hero-slide" style="background-image:url('/assets/hero-2.jpg')">
+      <div class="container hero-content">
+        <p class="hero-h"><span class="line-gold">Live Football &amp; Sports</span><span class="line-white">streamed in 4K &amp; 8K</span></p>
+        <p class="lead">Watch every big match live, in crisp 4K and 8K, on the screens you already own. No dish, no engineer visit.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red btn-lg" href="https://wa.me/447877815180?text=Hi%20FirestickStream%2C%20I%20want%20to%20get%20started.">Get Started</a>
+          <a class="btn btn-gold btn-lg" href="#pricing">See Plans</a>
+        </div>
+        <p class="hero-note"><strong>Free 24-hour trial.</strong> 7-day money-back promise. No card needed.</p>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('/assets/hero-3.jpg')">
+      <div class="container hero-content">
+        <p class="hero-h"><span class="line-gold">Movies &amp; Box Sets</span><span class="line-white">on any screen you own</span></p>
+        <p class="lead">New releases, all-time favourites and box sets to binge, on your Firestick, phone or TV.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red btn-lg" href="https://wa.me/447877815180?text=Hi%20FirestickStream%2C%20I%20want%20to%20get%20started.">Get Started</a>
+          <a class="btn btn-gold btn-lg" href="#pricing">See Plans</a>
+        </div>
+        <p class="hero-note"><strong>Free 24-hour trial.</strong> 7-day money-back promise. No card needed.</p>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('/assets/hero-4.jpg')">
+      <div class="container hero-content">
+        <p class="hero-h"><span class="line-gold">Live TV, Anytime</span><span class="line-white">on Firestick, Smart TV &amp; Sky Glass</span></p>
+        <p class="lead">Live TV, sport and movies, ready in minutes with a free 24-hour trial.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red btn-lg" href="https://wa.me/447877815180?text=Hi%20FirestickStream%2C%20I%20want%20to%20get%20started.">Get Started</a>
+          <a class="btn btn-gold btn-lg" href="#pricing">See Plans</a>
+        </div>
+        <p class="hero-note"><strong>Free 24-hour trial.</strong> 7-day money-back promise. No card needed.</p>
+      </div>
+    </div>
   </div>
+  <button class="hero-arrow hero-prev" id="heroPrev" type="button" aria-label="Previous slide">&#8249;</button>
+  <button class="hero-arrow hero-next" id="heroNext" type="button" aria-label="Next slide">&#8250;</button>
 </section>
 
 <!-- 1. SERVICE CARDS -->
@@ -138,7 +177,7 @@
 </section>
 
 <!-- 3. PRICING -->
-<section class="pricing-section on-dark">
+<section class="pricing-section on-dark" id="pricing">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow gold">Tariffs</span>
