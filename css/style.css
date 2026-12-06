@@ -78,10 +78,6 @@ section{padding:80px 0}
 .hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
 .hero-note{color:var(--grey-light);font-size:.92rem;margin-top:22px}
 .hero-note strong{color:var(--gold)}
-.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s ease;font-family:inherit;padding:0 0 2px}
-.hero-arrow:hover{background:rgba(255,255,255,.32)}
-.hero-prev{left:18px}
-.hero-next{right:18px}
 
 /* Service cards row overlapping hero */
 .services-row{position:relative;z-index:3;margin-top:-90px;padding:0 0 70px;background:transparent}
@@ -297,7 +293,6 @@ section{padding:80px 0}
 .main-nav a:hover{transform:translateY(-1px)}
 .main-nav a::after{transition:transform .2s ease,background .2s ease}
 .main-nav a:hover::after{transform:scale(1.7);background:var(--gold)}
-.hero-arrow:hover{transform:translateY(-50%) scale(1.12)}
 .plan,.blog-card,.device,.card,.step,.channel,.contact-card,.live-tv{will-change:transform}
 .plan{transition:transform .25s ease,box-shadow .25s ease}
 .plan:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px);box-shadow:0 24px 48px rgba(0,0,0,.2)}
@@ -383,9 +378,6 @@ section{padding:80px 0}
   .header-cta{display:none}
 }
 @media (max-width:960px){
-  .hero-arrow{width:44px;height:44px;font-size:24px}
-  .hero-prev{left:10px}
-  .hero-next{right:10px}
   .hero-content{padding:80px 0 120px}
   .services-card{grid-template-columns:1fr}
   .service{border-left:0;border-top:1px solid #DDD8C6}
@@ -403,7 +395,6 @@ section{padding:80px 0}
   section{padding:56px 0}
   .hero h1,.hero .hero-h{font-size:2rem;max-width:none}
   .hero p.lead{font-size:1rem}
-  .hero-arrow{width:40px;height:40px;font-size:22px}
   .hero-content{padding:70px 0 110px}
   .stat-row{gap:24px}
   .plan.popular{transform:none}
