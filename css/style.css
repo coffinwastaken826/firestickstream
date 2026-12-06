@@ -96,6 +96,7 @@ section{padding:80px 0}
 
 /* Family section (white) */
 .family-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.family-grid>div:first-child{background:rgba(255,255,255,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.65);border-radius:20px;padding:32px 30px;box-shadow:0 18px 40px rgba(0,0,0,.14)}
 .family-grid h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:800;margin-bottom:16px}
 .family-grid h2 .red{color:var(--red)}
 .family-grid p{color:var(--ink);margin-bottom:18px}
@@ -147,13 +148,6 @@ section{padding:80px 0}
 .ribbon{position:absolute;top:14px;right:14px;transform:none;background:var(--red-dark);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;z-index:2;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
 
 
-/* Red band */
-.red-band{background:var(--red-dark);position:relative;overflow:hidden;padding:64px 0}
-.red-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.28) 1.6px,transparent 1.6px);background-size:22px 22px;opacity:.5;pointer-events:none}
-.red-band .container{position:relative;z-index:2;text-align:center}
-.red-band h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:800;color:#fff}
-.red-band h2 .black{color:#111}
-.red-band p{color:rgba(255,255,255,.85);margin:12px 0 26px}
 
 /* Trial offer (cream) */
 .trial-section{background:var(--cream)}
