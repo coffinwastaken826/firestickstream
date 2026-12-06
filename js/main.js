@@ -32,7 +32,7 @@
 
   // 3D tilt on cards: follows the mouse, max 5 degrees, fine pointers only
   if (window.matchMedia('(pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var tiltEls = document.querySelectorAll('.plan, .blog-card, .device, .card, .step, .channel, .contact-card, .live-tv');
+    var tiltEls = document.querySelectorAll('.plan, .blog-card, .device, .card, .step, .channel, .contact-card, .live-tv, .vod-card');
     tiltEls.forEach(function (el) {
       el.addEventListener('mousemove', function (e) {
         var r = el.getBoundingClientRect();

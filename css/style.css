@@ -293,7 +293,7 @@ section{padding:80px 0}
 .main-nav a:hover{transform:translateY(-1px)}
 .main-nav a::after{transition:transform .2s ease,background .2s ease}
 .main-nav a:hover::after{transform:scale(1.7);background:var(--gold)}
-.plan,.blog-card,.device,.card,.step,.channel,.contact-card,.live-tv{will-change:transform}
+.plan,.blog-card,.device,.card,.step,.channel,.contact-card,.live-tv,.vod-card{will-change:transform}
 .plan{transition:transform .25s ease,box-shadow .25s ease}
 .plan:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px);box-shadow:0 24px 48px rgba(0,0,0,.2)}
 .plan.popular:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-16px)}
@@ -368,6 +368,24 @@ section{padding:80px 0}
 .live-badge.not-live{color:var(--gold)}
 .live-play .icon-pause{margin-left:0}
 
+
+/* VOD poster wall (homepage): two marquee rows above the family section */
+.vod-section{background:var(--navy);overflow:hidden}
+.vod-section .vod-accent{color:var(--red)}
+.vod-row{overflow:hidden;margin-bottom:16px}
+.vod-row:last-child{margin-bottom:0}
+.vod-track{display:flex;width:max-content;animation:vodScroll 45s linear infinite}
+.vod-row-reverse .vod-track{animation-direction:reverse}
+.vod-row:hover .vod-track{animation-play-state:paused}
+@keyframes vodScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.vod-card{position:relative;flex:0 0 auto;width:170px;margin-right:16px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.vod-card img{width:100%;height:auto;display:block;aspect-ratio:2/3;object-fit:cover}
+.vod-card-meta{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 12px;background:linear-gradient(180deg,transparent,rgba(5,7,13,.92));text-align:left}
+.vod-genre{display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-light)}
+.vod-card-meta b{display:block;color:#fff;font-family:'Montserrat',sans-serif;font-size:1rem;line-height:1.25;margin-top:2px}
+.vod-card:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px) scale(1.03);border-color:var(--red);box-shadow:0 20px 40px rgba(0,0,0,.5),0 0 0 1px rgba(0,201,167,.4)}
+@media (prefers-reduced-motion:reduce){.vod-track{animation:none!important}.vod-row{overflow-x:auto}}
+
 /* Responsive */
 @media (max-width:1100px){
   .main-nav{position:absolute;top:calc(100% + 10px);left:0;right:0;background:rgba(23,20,34,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.4);flex-direction:column;padding:10px 16px 14px;display:none;margin-left:0}
@@ -391,6 +409,7 @@ section{padding:80px 0}
 }
 @media (max-width:640px){
   .grid-3,.grid-2,.pricing-grid,.blog-grid,.channel-grid,.devices-grid,.steps,.contact-cards{grid-template-columns:1fr}
+  .vod-card{width:140px}
   .services-row{margin-top:-60px}
   section{padding:56px 0}
   .hero h1,.hero .hero-h{font-size:2rem;max-width:none}
