@@ -258,6 +258,25 @@ section{padding:80px 0}
 .cta-band h2{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin-bottom:10px}
 .cta-band p{color:rgba(255,255,255,.88);margin-bottom:26px}
 
+/* Blog */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.blog-card{display:block;background:#fff;border:1px solid #E7E2CF;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.blog-card:hover{transform:translateY(-3px);border-color:var(--red)}
+.blog-card img{width:100%;height:190px;object-fit:cover;display:block}
+.blog-card-body{padding:20px 22px 22px}
+.blog-card-body h3{font-size:1.12rem;margin-bottom:8px}
+.blog-card-body h3 a{color:var(--navy)}
+.blog-card-body p{color:var(--grey);font-size:.95rem;margin-bottom:12px}
+.blog-date{display:block;font-size:.85rem;color:var(--grey);margin-bottom:8px}
+.read-more{color:var(--red);font-weight:700;font-size:.92rem}
+.post-img{width:100%;height:auto;border-radius:14px;display:block;margin-bottom:28px}
+.post-body{max-width:820px;margin:0 auto}
+.post-body h2{font-size:1.35rem;margin:32px 0 10px}
+.post-body p,.post-body li{color:var(--grey);margin-bottom:10px}
+.post-body ul,.post-body ol{padding-left:22px;margin-bottom:14px}
+.post-body a{color:var(--red);font-weight:600}
+.post-meta{color:var(--grey);font-size:.92rem;margin-bottom:8px}
+
 /* Responsive */
 @media (max-width:1100px){
   .main-nav{position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:12px 20px 18px;border-bottom:1px solid var(--navy-line);display:none;margin-left:0}
@@ -277,12 +296,13 @@ section{padding:80px 0}
   .service:first-child{border-top:0}
   .family-grid,.trial-grid,.split{grid-template-columns:1fr;gap:32px}
   .pricing-grid{grid-template-columns:repeat(2,1fr)}
+  .blog-grid{grid-template-columns:repeat(2,1fr)}
   .channel-grid{grid-template-columns:repeat(3,1fr)}
   .devices-grid{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:640px){
-  .grid-3,.grid-2,.pricing-grid,.channel-grid,.devices-grid,.steps,.contact-cards{grid-template-columns:1fr}
+  .grid-3,.grid-2,.pricing-grid,.blog-grid,.channel-grid,.devices-grid,.steps,.contact-cards{grid-template-columns:1fr}
   .services-row{margin-top:-60px}
   section{padding:56px 0}
   .hero h1,.hero .hero-h{font-size:2rem;max-width:none}
