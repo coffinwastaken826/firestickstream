@@ -361,6 +361,18 @@ section{padding:80px 0}
 @keyframes waPulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.55);opacity:0}100%{transform:scale(1.55);opacity:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 
+
+/* Live TV category switcher: crossfade, Ken Burns play mode, badge states */
+.chip{font-family:inherit;cursor:pointer}
+.chip.hot{box-shadow:0 0 0 2px rgba(0,201,167,.35)}
+.live-chips .chip:active{transform:scale(.94)}
+.live-tv img{transition:opacity .28s ease,transform .5s ease}
+.live-tv.switching img{opacity:0;transform:scale(1.02)}
+.live-tv.playing img{animation:kenBurns 14s ease-in-out infinite alternate}
+@keyframes kenBurns{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.live-badge.not-live{color:var(--gold)}
+.live-play .icon-pause{margin-left:0}
+
 /* Responsive */
 @media (max-width:1100px){
   .main-nav{position:absolute;top:calc(100% + 10px);left:0;right:0;background:rgba(23,20,34,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.4);flex-direction:column;padding:10px 16px 14px;display:none;margin-left:0}
