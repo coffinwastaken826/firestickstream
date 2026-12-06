@@ -399,4 +399,28 @@ section{padding:80px 0}
   .stat-row{gap:24px}
   .plan.popular{transform:none}
   .cta-band{padding:36px 22px}
+  .header-inner{gap:20px;padding:8px 10px 8px 16px}
+  .logo{font-size:1.15rem;white-space:nowrap}
+  .logo-ring{width:30px;height:30px}
+  .mini-grid{grid-template-columns:1fr}
+  .ribbon{top:12px;right:12px;transform:none;border-radius:999px;padding:6px 12px;font-size:.68rem}
+  .plan:hover .ribbon{transform:none}
+  .visual-panel{padding:18px}
+  .live-play{width:56px;height:56px}
+  .live-play svg{width:22px;height:22px}
+  .live-bar{padding:30px 16px 12px}
+  .live-bar b{font-size:.95rem}
+  .live-badge{top:10px;left:10px;padding:6px 10px}
+  .quality-badge{top:10px;right:10px;padding:6px 9px}
+  .burst{width:80px;height:80px;top:-18px;right:8px}
+  .burst span{font-size:.7rem}
+  .offer-panel{padding:56px 22px 36px}
+}
+@media (max-width:480px){
+  .logo{font-size:1.1rem}
+  .hero h1,.hero .hero-h{font-size:1.8rem}
+  .hero p.lead{margin:16px 0 20px}
+  .hero-content{padding:64px 0 70px}
+  .hero-ctas{flex-direction:column}
+  .hero-ctas .btn{width:100%}
 }
